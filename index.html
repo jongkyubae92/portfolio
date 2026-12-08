@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>배종규 포트폴리오</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#hero" class="nav__logo">MyPortfolio</a>
+      <div class="nav__actions">
+        <button type="button" class="icon-btn theme-toggle" aria-label="다크 모드 전환">🌙</button>
+        <button type="button" class="icon-btn hamburger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      </div>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1>안녕하세요, <span class="accent">배종규</span>입니다</h1>
+      <p class="hero__typing" data-text="꾸준히 배우고 직접 만드는 사람입니다."></p>
+      <a href="#projects" class="btn">프로젝트 보기</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="reveal">About</h2>
+      <article class="about reveal">
+        <img src="images/profile.jpg" alt="배종규의 프로필 이미지" class="about__img" width="180" height="180">
+        <div>
+          <h3>자기소개</h3>
+          <p>안녕하세요. <br>
+            비전공자라 코딩에 대해 아직 많이 어색하고 부족하네요. <br>
+            새로운 것을 배우면서 성장하고 싶습니다. </p>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="reveal">Skills</h2>
+      <ul class="skills">
+        <li class="card reveal">HTML</li>
+        <li class="card reveal">CSS</li>
+        <li class="card reveal">JavaScript</li>
+        <li class="card reveal">Git / GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="reveal">Projects</h2>
+      <div class="filters" aria-label="언어별 필터"></div>
+      <div class="projects-status" role="status"></div>
+      <div class="projects-grid"></div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="reveal">Contact</h2>
+      <form class="form reveal" novalidate>
+        <div class="form__field">
+          <label for="name">이름</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+          <p class="form__error" id="name-error"></p>
+        </div>
+        <div class="form__field">
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <p class="form__error" id="email-error"></p>
+        </div>
+        <div class="form__field">
+          <label for="message">메시지</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="form__error" id="message-error"></p>
+        </div>
+        <button type="submit" class="btn">보내기</button>
+        <p class="form__success" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 배종규. All rights reserved.</p>
+    <ul class="footer__links">
+      <li><a href="https://github.com/jongkyubae92" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="mailto:b9lovjeme2g@gmail.com">Email</a></li>
+    </ul>
+  </footer>
+
+  <button type="button" class="scroll-top" aria-label="맨 위로 이동">↑</button>
+</body>
+</html>
