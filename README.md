@@ -167,7 +167,7 @@ portfolio/
 |:---:|:---:|---|
 | 1단계 | 이벤트 | 사용자가 Projects 섹션에서 JavaScript 필터 버튼을 클릭 |
 | 2단계 | 상태 변경 | 현재 선택된 필터 상태 변수(currentFilter)를 'All'에서 'JavaScript'로 업데이트 |
-| 3단계 | DOM 업데이트 | enderProjects() 함수가 실행되어 바뀐 상태('JavaScript')에 맞는 프로젝트만 filter()로 걸러낸 뒤,<br>카드 영역(#projects-grid)의 DOM을 새로 그림 |
+| 3단계 | DOM 업데이트 | enderProjects() 함수가 실행되어<br>바뀐 상태('JavaScript')에 맞는 프로젝트만 filter()로 걸러낸 뒤,<br>카드 영역(#projects-grid)의 DOM을 새로 그림 |
 
 <br><br><br>
 
