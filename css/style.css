@@ -244,11 +244,58 @@ img { max-width: 100%; }
   .nav__actions { order: 3; }
   .hero h1 { font-size: 2.8rem; }
   .about { flex-direction: row; text-align: left; }
-  .skills { grid-template-columns: repeat(4, 1fr); }
+  .skills { grid-template-columns: repeat(3, 1fr); }
 }
 
 /* 11. 데스크톱 */
 @media (min-width: 1024px) {
   .hero h1 { font-size: 3.5rem; }
   .section { padding: 6rem var(--space-lg); }
+}
+
+/* 1. Skills & Projects 섹션 전체 가로 폭 확장 */
+#skills.section,
+#projects.section {
+  max-width: 1250px;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* 2. Skills & Projects 카드 공통 레이아웃 (제목 가운데/강조, 내용 왼쪽/들여쓰기) */
+#skills .card,
+#projects .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  word-break: keep-all;
+}
+
+#skills .card h3,
+#projects .card h3 {
+  text-align: center;
+  font-size: 1.5rem;       /* 제목 글씨 확대 */
+  font-weight: 700;        /* 제목 굵게 강조 */
+  margin-bottom: 0.65rem;
+}
+
+#skills .card p,
+#projects .card p {
+  text-align: left;
+  font-size: 0.86rem;      /* 내용 글씨 축소 */
+  line-height: 1.55;
+  padding-left: 0.75rem;   /* 내용 왼쪽 들여쓰기 */
+}
+
+/* 3. Projects 섹션 데스크톱 2x2 (2열) 그리드 적용 */
+@media (min-width: 768px) {
+  #projects #project-list,
+  #projects #projects-grid,
+  #projects .projects-grid,
+  #projects .projects,
+  #projects .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
 }
