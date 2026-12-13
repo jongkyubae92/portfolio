@@ -106,7 +106,7 @@ img { max-width: 100%; }
 .hero h1 {
   font-size: 2rem;
   word-break: keep-all;
-  text-align: left; /* 글자 덩어리는 화면 중앙에 두고, 4줄의 시작선(안·종·잘·부)만 왼쪽 맞춤 */
+  text-align: left;
 }
 .accent { color: var(--color-primary); }
 .hero__typing { min-height: 1.6em; color: var(--color-muted); }
