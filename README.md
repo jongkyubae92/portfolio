@@ -60,7 +60,7 @@
 | 스크롤에 따른 헤더 스타일 변경 | 완료 | `css/style.css`, `js/main.js` (`.header.scrolled`) |
 | 다크 모드 상태 저장 (`localStorage`) | 완료 | `js/main.js` |
 | 스크롤 등장 애니메이션 (`IntersectionObserver`) | 완료 | `css/style.css`, `js/main.js` (`.reveal.visible`) |
-| GitHub API 연동 프로젝트 목록 (로딩/성공/에러 처리) | 완료 | `js/main.js` (스피너, 에러 재시도 UI 포함) |
+| GitHub API 연동 프로젝트 목록 (로딩/성공/에러) | 완료 | `js/main.js` (스피너, 에러 재시도 UI 포함) |
 | 문의 폼 유효성 검사 및 피드백 | 완료 | `js/main.js` (`.invalid`, `.form__error`) |
 | GitHub Pages 정적 웹 배포 | 완료 | `https://jongkyubae92.github.io/portfolio/` |
 
