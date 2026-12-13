@@ -1,4 +1,4 @@
-# 배종규 (Jongkyu Bae) Portfolio
+﻿# 배종규 (Jongkyu Bae) Portfolio
 
 코디세이(Codyssey) AI 올인원 과정에서 학습한 내용을 바탕으로, 외부 프레임워크 없이 **순수 HTML, CSS, JavaScript(Vanilla JS)**만으로 처음부터 설계하고 구현한 반응형 웹 포트폴리오입니다.  
 "사용자 이벤트 → 상태 변경 → 화면 업데이트"의 기본 동작 원리를 직접 코드로 구현하고, 배포 및 트러블슈팅 전 과정을 기록하는 데 집중했습니다.
@@ -16,7 +16,7 @@
 
 | 데스크톱 (라이트 모드) | 데스크톱 (다크 모드) |
 |---|---|
-| ![데스크톱 라이트 모드 화면](images/desktop.jpg) | ![데스크톱 다크 모드 화면](images/darkmode.jpg) |
+| ![데스크톱 라이트 모드 화면](images/desktop.png) | ![데스크톱 다크 모드 화면](images/darkmode.png) |
 
 - **라이트 / 다크 모드 전환:** 작업실 일러스트 배경(`hero-bg.webp`) 위에 `--color-bg-overlay` 그라데이션 오버레이와 `backdrop-filter`를 적용하여 두 테마 모두에서 텍스트가 선명하게 읽히도록 구성했습니다.
 
@@ -24,7 +24,7 @@
 
 | 모바일 기본 화면 | 모바일 햄버거 메뉴 열림 |
 |---|---|
-| ![모바일 기본 화면](images/mobile.jpg) | ![햄버거 메뉴 열림 화면](images/hamburgermenu.jpg) |
+| ![모바일 기본 화면](images/mobile.png) | ![햄버거 메뉴 열림 화면](images/hamburgermenu.png) |
 
 - **모바일 뷰 (768px 미만):** 상단 내비게이션 링크가 햄버거 버튼(`☰`)으로 전환되며, 버튼을 클릭하면 드롭다운 메뉴가 펼쳐지고 닫기 버튼(`✕`)으로 바뀝니다.
 
@@ -96,7 +96,7 @@ portfolio/
 └── images/
     ├── hero-bg.webp          # 전체 배경 작업실 일러스트 (WebP)
     ├── profile.webp          # It's ME 섹션 프로필 이미지 (WebP)
-    ├── desktop.jpg           # README 데스크톱 라이트 모드 스크린샷
-    ├── darkmode.jpg          # README 데스크톱 다크 모드 스크린샷
-    ├── mobile.jpg            # README 모바일 기본 화면 스크린샷
-    └── hamburgermenu.jpg     # README 모바일 햄버거 메뉴 열림 스크린샷
+    ├── desktop.png           # README 데스크톱 라이트 모드 스크린샷
+    ├── darkmode.png          # README 데스크톱 다크 모드 스크린샷
+    ├── mobile.png            # README 모바일 기본 화면 스크린샷
+    └── hamburgermenu.png     # README 모바일 햄버거 메뉴 열림 스크린샷
