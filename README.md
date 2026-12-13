@@ -1,7 +1,7 @@
 ﻿# 배종규 (Jongkyu Bae) Portfolio
 
 코디세이(Codyssey) AI 올인원 과정에서 학습한 내용을 바탕으로, <br>
-외부 프레임워크 없이 <strong>순수 HTML, CSS, JavaScript(Vanilla JS)<strong>만으로 처음부터 설계하고 구현한 반응형 웹 포트폴리오입니다.  
+외부 프레임워크 없이 <strong>순수 HTML, CSS, JavaScript(Vanilla JS)</strong>만으로 처음부터 설계하고 구현한 반응형 웹 포트폴리오입니다.  
 "사용자 이벤트 → 상태 변경 → 화면 업데이트"의 기본 동작 원리를 직접 코드로 구현하고, <br>
 배포 및 트러블슈팅 전 과정을 기록하는 데 집중했습니다.<br><br><br>
 
