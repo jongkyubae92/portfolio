@@ -12,14 +12,21 @@
 
 ## 스크린샷
 
-### 반응형 화면 비교
+### 전체 화면 (데스크톱 & 다크 모드)
 
-| 데스크톱 (Desktop) | 모바일 (Mobile) |
+| 데스크톱 (라이트 모드) | 데스크톱 (다크 모드) |
 |---|---|
-| ![데스크톱 화면](images/screenshot-desktop.png) | ![모바일 화면](images/screenshot-mobile.png) |
+| ![데스크톱 라이트 모드 화면](images/desktop.jpg) | ![데스크톱 다크 모드 화면](images/darkmode.jpg) |
 
-- **데스크톱:** 작업실 일러스트 배경(`hero-bg.webp`) 위에 반투명 오버레이(`--color-bg-overlay`)와 `backdrop-filter`를 적용하여 라이트/다크 모드 모두에서 텍스트 가독성을 확보했습니다.
-- **모바일:** 768px 미만 환경에서 상단 메뉴가 햄버거 버튼(`☰`)으로 전환되며, 그리드 카드가 1열로 자동 재배치됩니다.
+- **라이트 / 다크 모드 전환:** 작업실 일러스트 배경(`hero-bg.webp`) 위에 `--color-bg-overlay` 그라데이션 오버레이와 `backdrop-filter`를 적용하여 두 테마 모두에서 텍스트가 선명하게 읽히도록 구성했습니다.
+
+### 반응형 및 동작 확인 화면 (모바일)
+
+| 모바일 기본 화면 | 모바일 햄버거 메뉴 열림 |
+|---|---|
+| ![모바일 기본 화면](images/mobile.jpg) | ![햄버거 메뉴 열림 화면](images/hamburgermenu.jpg) |
+
+- **모바일 뷰 (768px 미만):** 상단 내비게이션 링크가 햄버거 버튼(`☰`)으로 전환되며, 버튼을 클릭하면 드롭다운 메뉴가 펼쳐지고 닫기 버튼(`✕`)으로 바뀝니다.
 
 ## 평가자 빠른 확인 가이드
 
@@ -63,7 +70,7 @@
 |---|---|---|
 | 배경 가독성 오버레이 | 작업실 배경 이미지(`hero-bg.webp`) 위에 `--color-bg-overlay` 그라데이션과 `backdrop-filter: blur()`를 적용해 라이트·다크 모드 모두 선명한 가독성 구현 | `css/style.css` |
 | 이미지 포맷 최적화 | 프로필(`profile.webp`)과 배경(`hero-bg.webp`)을 차세대 이미지 포맷인 `.webp`로 적용해 초기 로딩 속도 개선 | `index.html`, `css/style.css` |
-| 타이포그래피 연출 | Hero 메인 헤딩에 `<span>`과 `.accent` 클래스를 조합해 핵심 이니셜 강조 및 좌측 기준선 정렬 적용 | `index.html`, `css/style.css` |
+| 타이포그래피 연출 | Hero 메인 헤딩에 `<span>`과 `.accent` 클래스를 조합해 핵심 이니셜(`안·종·잘·부`) 강조 및 좌측 기준선 정렬 적용 | `index.html`, `css/style.css` |
 
 ## 시맨틱 태그 사용 의도
 
@@ -80,14 +87,16 @@
 
 ```text
 portfolio/
-├── index.html                    # 시맨틱 마크업 기반 전체 페이지 구조
-├── README.md                     # 프로젝트 설명 및 구현 명세서
+├── index.html                # 시맨틱 마크업 기반 전체 페이지 구조
+├── README.md                 # 프로젝트 설명 및 구현 명세서
 ├── css/
-│   └── style.css                 # CSS 변수, 다크 모드, 오버레이, 반응형 레이아웃, 애니메이션
+│   └── style.css             # CSS 변수, 다크 모드, 오버레이, 반응형 레이아웃, 애니메이션
 ├── js/
-│   └── main.js                   # 내비게이션, 다크 모드, 타이핑 효과, GitHub API, 폼 검증 로직
+│   └── main.js               # 내비게이션, 다크 모드, 타이핑 효과, GitHub API, 폼 검증 로직
 └── images/
-    ├── hero-bg.webp              # 전체 배경 작업실 일러스트 (WebP)
-    ├── profile.webp              # It's ME 섹션 프로필 이미지 (WebP)
-    ├── screenshot-desktop.png    # README 데스크톱 미리보기 스크린샷
-    └── screenshot-mobile.png     # README 모바일 미리보기 스크린샷
+    ├── hero-bg.webp          # 전체 배경 작업실 일러스트 (WebP)
+    ├── profile.webp          # It's ME 섹션 프로필 이미지 (WebP)
+    ├── desktop.jpg           # README 데스크톱 라이트 모드 스크린샷
+    ├── darkmode.jpg          # README 데스크톱 다크 모드 스크린샷
+    ├── mobile.jpg            # README 모바일 기본 화면 스크린샷
+    └── hamburgermenu.jpg     # README 모바일 햄버거 메뉴 열림 스크린샷
