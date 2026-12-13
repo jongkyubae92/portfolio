@@ -11,11 +11,11 @@
 | 항목 | 주소 |
 |---|---|
 | 배포 사이트 | https://jongkyubae92.github.io/portfolio/ |
-| GitHub 저장소 | https://github.com/jongkyubae92/portfolio | <br><br><br>
+| GitHub 저장소 | https://github.com/jongkyubae92/portfolio | 
 
 
 
-
+<br><br><br>
 ## 스크린샷
 
 ### 1. 전체 화면 (데스크톱 & 다크 모드)
