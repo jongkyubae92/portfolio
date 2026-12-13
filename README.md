@@ -16,6 +16,28 @@
 
 
 <br><br><br>
+
+## 폴더 구조
+
+```text
+portfolio/
+├── index.html                # 시맨틱 마크업 기반 전체 페이지 구조
+├── README.md                 # 프로젝트 설명 및 구현 명세서
+├── css/
+│   └── style.css             # CSS 변수, 다크 모드, 오버레이, 반응형 레이아웃, 애니메이션
+├── js/
+│   └── main.js               # 내비게이션, 다크 모드, 타이핑 효과, GitHub API, 폼 검증 로직
+└── images/
+    ├── hero-bg.webp          # 전체 배경 작업실 일러스트 (WebP)
+    ├── profile.webp          # It's ME 섹션 프로필 이미지 (WebP)
+    ├── desktop.png           # README 데스크톱 라이트 모드 스크린샷
+    ├── darkmode.png          # README 데스크톱 다크 모드 스크린샷
+    ├── mobile.png            # README 모바일 기본 화면 스크린샷
+    └── hamburgermenu.png     # README 모바일 햄버거 메뉴 열림 스크린샷
+
+
+<br><br><br>
+
 ## 스크린샷
 
 ### 1. 전체 화면 (데스크톱 & 다크 모드)
@@ -93,20 +115,3 @@
 | `article` | 자기소개 본문, 스킬/프로젝트 카드 | 개별적으로 분리해도 하나의 완성된 의미를 갖는 독립 콘텐츠 단위를 표현합니다. |
 | `footer` | 최하단 영역 | 저작권 정보와 GitHub 등 외부 링크를 담은 맺음말 영역을 구분합니다. |
 
-## 폴더 구조
-
-```text
-portfolio/
-├── index.html                # 시맨틱 마크업 기반 전체 페이지 구조
-├── README.md                 # 프로젝트 설명 및 구현 명세서
-├── css/
-│   └── style.css             # CSS 변수, 다크 모드, 오버레이, 반응형 레이아웃, 애니메이션
-├── js/
-│   └── main.js               # 내비게이션, 다크 모드, 타이핑 효과, GitHub API, 폼 검증 로직
-└── images/
-    ├── hero-bg.webp          # 전체 배경 작업실 일러스트 (WebP)
-    ├── profile.webp          # It's ME 섹션 프로필 이미지 (WebP)
-    ├── desktop.png           # README 데스크톱 라이트 모드 스크린샷
-    ├── darkmode.png          # README 데스크톱 다크 모드 스크린샷
-    ├── mobile.png            # README 모바일 기본 화면 스크린샷
-    └── hamburgermenu.png     # README 모바일 햄버거 메뉴 열림 스크린샷
