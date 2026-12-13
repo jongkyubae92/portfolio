@@ -9,7 +9,7 @@
 ## 바로가기
 
 | 항목 | 주소 |
-|---|---|
+|:---:|:---:|
 | 배포 사이트 | https://jongkyubae92.github.io/portfolio/ |
 | GitHub 저장소 | https://github.com/jongkyubae92/portfolio | 
 
@@ -21,7 +21,7 @@
 ### (1) 필수 구현 항목
 
 | 요구사항 | &nbsp;&nbsp;상태&nbsp;&nbsp; | 구현 위치 및 설명 | 
-|---|:---:|---|
+|:---:|:---:|---|
 | Hero, It's ME, Skills, Projects, Contact, Footer 구성 | 완료 | `index.html` |
 | 시맨틱 HTML 태그 활용 | 완료 | `header`, `nav`, `main`, `section`, `article`, `footer` |
 | CSS 변수 및 다크 모드 테마(`[data-theme="dark"]`) | 완료 | `css/style.css` (`:root` 및 테마 변수 재정의) |
@@ -76,12 +76,12 @@ portfolio/
 ## 2. 시맨틱 태그 사용 의도
 
 | 태그 | 적용 영역 | 사용 이유 |
-|---|---|---|
+|:---:|:---:|---|
 | `header` | 최상단 고정 바 | 사이트 로고와 전역 메뉴, 테마 전환 버튼을 담는 머리말 영역을 명시합니다. |
 | `nav` | 상단 내비게이션 | 페이지 내부 섹션으로 이동하는 주요 링크 모음임을 `aria-label="주 메뉴"`와 함께 구조화합니다. |
 | `main` | 핵심 본문 전체 | 문서의 중심 콘텐츠 영역을 감싸 스크린 리더와 검색 엔진이 본문을 즉시 식별하도록 합니다. |
-| `section` | Hero, It's ME, Skills, Projects, Contact | 독립된 주제를 가진 구획을 나누고, 내비게이션 앵커(`#about`, `#skills` 등)의 이동 목적지 역할을 합니다. |
-| `article` | 자기소개 본문, 스킬/프로젝트 카드 | 개별적으로 분리해도 하나의 완성된 의미를 갖는 독립 콘텐츠 단위를 표현합니다. |
+| `section` | Hero, It's ME, Skills, Projects, Contact | 독립된 주제를 가진 구획을 나누고,<br>내비게이션 앵커(`#about`, `#skills` 등)의 이동 목적지 역할을 합니다. |
+| `article` | 자기소개 본문,<br>스킬/프로젝트 카드 | 개별적으로 분리해도 하나의 완성된 의미를 갖는 독립 콘텐츠 단위를 표현합니다. |
 | `footer` | 최하단 영역 | 저작권 정보와 GitHub 등 외부 링크를 담은 맺음말 영역을 구분합니다. |
 
 
