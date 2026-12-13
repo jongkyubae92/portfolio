@@ -49,20 +49,20 @@
 
 | 요구사항 | &nbsp;&nbsp;상태&nbsp;&nbsp; | 구현 위치 및 설명 |
 |---|:---:|---|
-| Hero, It's ME, Skills, Projects, Contact, Footer 구성 | ✅ 완료 | `index.html` |
-| 시맨틱 HTML 태그 활용 | 완료 | `header`, `nav`, `main`, `section`, `article`, `footer` |
-| CSS 변수 및 다크 모드 테마(`[data-theme="dark"]`) | 완료 | `css/style.css` (`:root` 및 테마 변수 재정의) |
-| Flexbox 기반 내비게이션 바 | 완료 | `css/style.css` (`.nav`) |
-| CSS Grid 반응형 카드 레이아웃 | 완료 | `css/style.css` (`repeat(auto-fit, minmax(...))`) |
-| 모바일 우선 설계 및 반응형 브레이크포인트 | 완료 | `css/style.css` (`768px` 태블릿, `1024px` 데스크톱) |
-| 모바일 햄버거 메뉴 토글 | 완료 | `js/main.js`, `css/style.css` (`.nav__menu.active`) |
-| 부드러운 스크롤 및 맨 위로 가기 버튼 | 완료 | `css/style.css`, `js/main.js` (`.scroll-top`) |
-| 스크롤에 따른 헤더 스타일 변경 | 완료 | `css/style.css`, `js/main.js` (`.header.scrolled`) |
-| 다크 모드 상태 저장 (`localStorage`) | 완료 | `js/main.js` |
-| 스크롤 등장 애니메이션 (`IntersectionObserver`) | 완료 | `css/style.css`, `js/main.js` (`.reveal.visible`) |
-| GitHub API 연동 프로젝트 목록 (로딩/성공/에러 처리) | 완료 | `js/main.js` (스피너, 에러 재시도 UI 포함) |
-| 문의 폼 유효성 검사 및 피드백 | 완료 | `js/main.js` (`.invalid`, `.form__error`) |
-| GitHub Pages 정적 웹 배포 | 완료 | `https://jongkyubae92.github.io/portfolio/` |
+| Hero, It's ME, Skills, Projects, Contact, Footer 구성 | ✅&nbsp;완료 | `index.html` |
+| 시맨틱 HTML 태그 활용 | ✅&nbsp;완료 | `header`, `nav`, `main`, `section`, `article`, `footer` |
+| CSS 변수 및 다크 모드 테마(`[data-theme="dark"]`) | ✅&nbsp;완료 | `css/style.css` (`:root` 및 테마 변수 재정의) |
+| Flexbox 기반 내비게이션 바 | ✅&nbsp;완료 | `css/style.css` (`.nav`) |
+| CSS Grid 반응형 카드 레이아웃 | ✅&nbsp;완료 | `css/style.css` (`repeat(auto-fit, minmax(...))`) |
+| 모바일 우선 설계 및 반응형 브레이크포인트 | ✅&nbsp;완료 | `css/style.css` (`768px` 태블릿, `1024px` 데스크톱) |
+| 모바일 햄버거 메뉴 토글 | ✅&nbsp;완료 | `js/main.js`, `css/style.css` (`.nav__menu.active`) |
+| 부드러운 스크롤 및 맨 위로 가기 버튼 | ✅&nbsp;완료 | `css/style.css`, `js/main.js` (`.scroll-top`) |
+| 스크롤에 따른 헤더 스타일 변경 | ✅&nbsp;완료 | `css/style.css`, `js/main.js` (`.header.scrolled`) |
+| 다크 모드 상태 저장 (`localStorage`) | ✅&nbsp;완료 | `js/main.js` |
+| 스크롤 등장 애니메이션 (`IntersectionObserver`) | ✅&nbsp;완료 | `css/style.css`, `js/main.js` (`.reveal.visible`) |
+| GitHub API 연동 프로젝트 목록 (로딩/성공/에러 처리) | ✅&nbsp;완료 | `js/main.js` (스피너, 에러 재시도 UI 포함) |
+| 문의 폼 유효성 검사 및 피드백 | ✅&nbsp;완료 | `js/main.js` (`.invalid`, `.form__error`) |
+| GitHub Pages 정적 웹 배포 | ✅&nbsp;완료 | `https://jongkyubae92.github.io/portfolio/` |
 
 ### 추가 개선 및 디자인 커스터마이징
 
