@@ -151,7 +151,16 @@ img { max-width: 100%; }
   object-position: top;
   box-shadow: var(--shadow);
 }
-.skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-md); text-align: center; }
+.skills {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+@media (min-width: 1024px) {
+  .skills {
+    grid-template-columns: repeat(3, 1fr); /* 4칸에서 3칸(3열 x 2줄)으로 변경 */
+  }
+}
 
 /* 6. 프로젝트: Grid auto-fit + minmax */
 .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-sm); margin-bottom: var(--space-lg); }
