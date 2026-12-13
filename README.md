@@ -107,7 +107,7 @@ portfolio/
 
 <br><br><br>
 
-## 4. querySelector로 DOM을 선택하고, addEventListener로 이벤트를 연결하는 흐름(3단계)
+## 4. querySelector로 DOM을 선택하고, addEventListener로 이벤트를 연결(3단계)
 | 단계 | 동작 | 설명 |
 |:---:|:---:|---|
 | 1단계 | 대상 찾기(querySelector) | HTML 요소(DOM)을 찾아 변수에 담음 |
