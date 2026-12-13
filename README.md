@@ -47,9 +47,9 @@
 
 ### 필수 구현 항목
 
-| 요구사항 | 상태 | 구현 위치 및 설명 |
-|---|---|---|
-| Hero, It's ME(About), Skills, Projects, Contact, Footer 구성 | 완료 | `index.html` |
+| 요구사항 | &nbsp;&nbsp;상태&nbsp;&nbsp; | 구현 위치 및 설명 |
+|---|:---:|---|
+| Hero, It's ME, Skills, Projects, Contact, Footer 구성 | ✅ 완료 | `index.html` |
 | 시맨틱 HTML 태그 활용 | 완료 | `header`, `nav`, `main`, `section`, `article`, `footer` |
 | CSS 변수 및 다크 모드 테마(`[data-theme="dark"]`) | 완료 | `css/style.css` (`:root` 및 테마 변수 재정의) |
 | Flexbox 기반 내비게이션 바 | 완료 | `css/style.css` (`.nav`) |
