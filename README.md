@@ -1,35 +1,93 @@
-# 반응형 포트폴리오 웹사이트
+# 배종규 (Jongkyu Bae) Portfolio
 
-외부 라이브러리 없이 HTML, CSS, JavaScript만으로 만든 포트폴리오입니다.
+코디세이(Codyssey) AI 올인원 과정에서 학습한 내용을 바탕으로, 외부 프레임워크 없이 **순수 HTML, CSS, JavaScript(Vanilla JS)**만으로 처음부터 설계하고 구현한 반응형 웹 포트폴리오입니다.  
+"사용자 이벤트 → 상태 변경 → 화면 업데이트"의 기본 동작 원리를 직접 코드로 구현하고, 배포 및 트러블슈팅 전 과정을 기록하는 데 집중했습니다.
 
-- 배포 URL: https://jongkyubae92.github.io/portfolio/
+## 바로가기
 
-## 사용 기술
-HTML5 시맨틱 태그, CSS3(변수·Flexbox·Grid·미디어 쿼리), JavaScript ES6+, GitHub REST API, GitHub Pages
-
-## 기능
-- 모바일 퍼스트 반응형 (768px, 1024px)
-- 햄버거 메뉴, 부드러운 스크롤, 맨 위로 버튼
-- 다크 모드 (localStorage 저장, 시스템 설정 감지)
-- GitHub 저장소 목록 (로딩/성공/에러/빈 상태, 재시도, 언어 필터)
-- 문의 폼 유효성 검사 (실제 전송은 하지 않음)
-- 타이핑 효과, 스크롤 애니메이션
-
-## 기준값
-| 항목 | 값 |
+| 항목 | 주소 |
 |---|---|
-| 맨 위로 버튼 표시 | 스크롤 300px 이상 |
-| 네비게이션 배경 변경 | 스크롤 60px 이상 |
-| Intersection Observer threshold | 0.2 |
-
-## 상태 → 렌더링 흐름
-| 이벤트 | 상태 | 화면 |
-|---|---|---|
-| 테마 버튼 클릭 | `theme` | `data-theme` 변경 → 전체 색상 |
-| API 호출 | `projectState.status` | 로딩/카드/에러/빈 화면 |
-| 필터 클릭 | `projectState.filter` | 카드 목록 |
-| 폼 입력·제출 | 검사 결과 메시지 | 에러 표시/숨김 |
+| 배포 사이트 | https://jongkyubae92.github.io/portfolio/ |
+| GitHub 저장소 | https://github.com/jongkyubae92/portfolio |
 
 ## 스크린샷
-![데스크톱](images/screenshot-desktop.png)
-![모바일 다크 모드](images/screenshot-mobile.png)
+
+### 반응형 화면 비교
+
+| 데스크톱 (Desktop) | 모바일 (Mobile) |
+|---|---|
+| ![데스크톱 화면](images/screenshot-desktop.png) | ![모바일 화면](images/screenshot-mobile.png) |
+
+- **데스크톱:** 작업실 일러스트 배경(`hero-bg.webp`) 위에 반투명 오버레이(`--color-bg-overlay`)와 `backdrop-filter`를 적용하여 라이트/다크 모드 모두에서 텍스트 가독성을 확보했습니다.
+- **모바일:** 768px 미만 환경에서 상단 메뉴가 햄버거 버튼(`☰`)으로 전환되며, 그리드 카드가 1열로 자동 재배치됩니다.
+
+## 평가자 빠른 확인 가이드
+
+배포 사이트에 접속한 뒤 아래 순서대로 확인하면 핵심 기능을 약 3분 안에 점검할 수 있습니다.
+
+| 순서 | 확인 방법 | 기대 결과 |
+|---|---|---|
+| 1 | 페이지 첫 접속 또는 새로고침 | Hero 영역의 타이핑 애니메이션 문구가 한 글자씩 순차 출력됨 |
+| 2 | 아래로 스크롤 | 각 섹션이 부드럽게 나타나며(`reveal`), 스크롤 시 상단 헤더 스타일 변경 및 우측 하단 맨 위로 가기 버튼 표시 |
+| 3 | 상단 메뉴(`It's ME`, `Skills`, `Projects`, `Contact`) 클릭 | 해당 섹션 위치로 부드럽게 스크롤 이동 (`scroll-margin-top` 적용) |
+| 4 | 우측 상단 다크 모드 버튼(`🌙`) 클릭 | 전체 색상 테마 및 오버레이 투명도가 다크 모드로 즉시 전환되고 새로고침 후에도 유지됨 |
+| 5 | `Projects` 섹션의 필터 버튼 클릭 | 선택한 기술 스택(언어)에 해당하는 프로젝트 카드만 필터링되어 표시됨 |
+| 6 | 브라우저 창 너비를 768px 미만으로 축소 후 `☰` 클릭 | 모바일 내비게이션 메뉴가 열리고 다시 클릭하면 닫힘 |
+| 7 | `Contact` 폼을 빈 상태로 제출 | 각 입력칸 하단에 유효성 검사 에러 메시지 표시 |
+| 8 | `Contact` 폼에 올바른 값 입력 후 제출 | 전송 상태 피드백 후 완료 메시지 표시 및 입력칸 초기화 |
+
+## 미션 요구사항 체크리스트
+
+### 필수 구현 항목
+
+| 요구사항 | 상태 | 구현 위치 및 설명 |
+|---|---|---|
+| Hero, It's ME(About), Skills, Projects, Contact, Footer 구성 | 완료 | `index.html` |
+| 시맨틱 HTML 태그 활용 | 완료 | `header`, `nav`, `main`, `section`, `article`, `footer` |
+| CSS 변수 및 다크 모드 테마(`[data-theme="dark"]`) | 완료 | `css/style.css` (`:root` 및 테마 변수 재정의) |
+| Flexbox 기반 내비게이션 바 | 완료 | `css/style.css` (`.nav`) |
+| CSS Grid 반응형 카드 레이아웃 | 완료 | `css/style.css` (`repeat(auto-fit, minmax(...))`) |
+| 모바일 우선 설계 및 반응형 브레이크포인트 | 완료 | `css/style.css` (`768px` 태블릿, `1024px` 데스크톱) |
+| 모바일 햄버거 메뉴 토글 | 완료 | `js/main.js`, `css/style.css` (`.nav__menu.active`) |
+| 부드러운 스크롤 및 맨 위로 가기 버튼 | 완료 | `css/style.css`, `js/main.js` (`.scroll-top`) |
+| 스크롤에 따른 헤더 스타일 변경 | 완료 | `css/style.css`, `js/main.js` (`.header.scrolled`) |
+| 다크 모드 상태 저장 (`localStorage`) | 완료 | `js/main.js` |
+| 스크롤 등장 애니메이션 (`IntersectionObserver`) | 완료 | `css/style.css`, `js/main.js` (`.reveal.visible`) |
+| GitHub API 연동 프로젝트 목록 (로딩/성공/에러 처리) | 완료 | `js/main.js` (스피너, 에러 재시도 UI 포함) |
+| 문의 폼 유효성 검사 및 피드백 | 완료 | `js/main.js` (`.invalid`, `.form__error`) |
+| GitHub Pages 정적 웹 배포 | 완료 | `https://jongkyubae92.github.io/portfolio/` |
+
+### 추가 개선 및 디자인 커스터마이징
+
+| 항목 | 설명 | 구현 위치 |
+|---|---|---|
+| 배경 가독성 오버레이 | 작업실 배경 이미지(`hero-bg.webp`) 위에 `--color-bg-overlay` 그라데이션과 `backdrop-filter: blur()`를 적용해 라이트·다크 모드 모두 선명한 가독성 구현 | `css/style.css` |
+| 이미지 포맷 최적화 | 프로필(`profile.webp`)과 배경(`hero-bg.webp`)을 차세대 이미지 포맷인 `.webp`로 적용해 초기 로딩 속도 개선 | `index.html`, `css/style.css` |
+| 타이포그래피 연출 | Hero 메인 헤딩에 `<span>`과 `.accent` 클래스를 조합해 핵심 이니셜 강조 및 좌측 기준선 정렬 적용 | `index.html`, `css/style.css` |
+
+## 시맨틱 태그 사용 의도
+
+| 태그 | 적용 영역 | 사용 이유 |
+|---|---|---|
+| `header` | 최상단 고정 바 | 사이트 로고와 전역 메뉴, 테마 전환 버튼을 담는 머리말 영역을 명시합니다. |
+| `nav` | 상단 내비게이션 | 페이지 내부 섹션으로 이동하는 주요 링크 모음임을 `aria-label="주 메뉴"`와 함께 구조화합니다. |
+| `main` | 핵심 본문 전체 | 문서의 중심 콘텐츠 영역을 감싸 스크린 리더와 검색 엔진이 본문을 즉시 식별하도록 합니다. |
+| `section` | Hero, It's ME, Skills, Projects, Contact | 독립된 주제를 가진 구획을 나누고, 내비게이션 앵커(`#about`, `#skills` 등)의 이동 목적지 역할을 합니다. |
+| `article` | 자기소개 본문, 스킬/프로젝트 카드 | 개별적으로 분리해도 하나의 완성된 의미를 갖는 독립 콘텐츠 단위를 표현합니다. |
+| `footer` | 최하단 영역 | 저작권 정보와 GitHub 등 외부 링크를 담은 맺음말 영역을 구분합니다. |
+
+## 폴더 구조
+
+```text
+portfolio/
+├── index.html                    # 시맨틱 마크업 기반 전체 페이지 구조
+├── README.md                     # 프로젝트 설명 및 구현 명세서
+├── css/
+│   └── style.css                 # CSS 변수, 다크 모드, 오버레이, 반응형 레이아웃, 애니메이션
+├── js/
+│   └── main.js                   # 내비게이션, 다크 모드, 타이핑 효과, GitHub API, 폼 검증 로직
+└── images/
+    ├── hero-bg.webp              # 전체 배경 작업실 일러스트 (WebP)
+    ├── profile.webp              # It's ME 섹션 프로필 이미지 (WebP)
+    ├── screenshot-desktop.png    # README 데스크톱 미리보기 스크린샷
+    └── screenshot-mobile.png     # README 모바일 미리보기 스크린샷
