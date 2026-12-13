@@ -43,7 +43,7 @@
 ### (2) 추가 개선 및 디자인 커스터마이징
 
 | 항목 | 설명 | 구현 위치 |
-|---|---|---|
+|:---:|---|---|
 | **배경 가독성<br>오버레이** | 작업실 배경 이미지(`hero-bg.webp`) 위에 `--color-bg-overlay` 그라데이션과<br>`backdrop-filter: blur()`를 적용해 라이트·다크 모드 모두 선명한 가독성 구현 | `css/style.css` |
 | **이미지 포맷<br>최적화** | 프로필(`profile.webp`)과 배경(`hero-bg.webp`)을<br>차세대 이미지 포맷인 `.webp`로 적용해 초기 로딩 속도 개선 | `index.html`,<br>`css/style.css` |
 | **타이포그래피<br>연출** | Hero 메인 헤딩에 `<span>`과 `.accent` 클래스를 조합해<br>핵심 이니셜(**안·종·잘·부**) 강조 및 좌측 기준선 정렬 적용 | `index.html`,<br>`css/style.css` |
