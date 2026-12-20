@@ -3,6 +3,7 @@ const GITHUB_USERNAME = 'jongkyubae92';
 const SCROLL_TOP_THRESHOLD = 300; // 맨 위로 버튼이 나타나는 위치(px)
 const NAV_THRESHOLD = 60;         // 네비게이션 배경이 바뀌는 위치(px)
 const REVEAL_THRESHOLD = 0.2;     // 요소가 20% 보이면 애니메이션
+const FORMSPREE_ID = 'xaejpqrz'; // formspree.io에서 만든 폼 ID (https://formspree.io/f/여기부분)
 
 // ===== 요소 선택 =====
 const root = document.documentElement;
@@ -137,7 +138,6 @@ const renderProjects = () => {
     statusEl.innerHTML = `
       <p>프로젝트를 불러올 수 없습니다</p>
       <button type="button" class="btn retry">다시 시도</button>`;
-    statusEl.querySelector('.retry').addEventListener('click', fetchProjects);
     return;
   }
   if (repos.length === 0) {
@@ -149,12 +149,6 @@ const renderProjects = () => {
   filtersEl.innerHTML = languages
     .map((lang) => `<button type="button" class="filter-btn ${lang === filter ? 'active' : ''}" data-lang="${escapeHTML(lang)}">${escapeHTML(lang)}</button>`)
     .join('');
-  filtersEl.querySelectorAll('.filter-btn').forEach((button) => {
-    button.addEventListener('click', () => {
-      projectState.filter = button.dataset.lang;
-      renderProjects();
-    });
-  });
 
   const visibleRepos = repos.filter(({ language }) => filter === 'All' || (language || '기타') === filter);
   gridEl.innerHTML = visibleRepos.map(createCard).join('');
@@ -177,6 +171,19 @@ const fetchProjects = async () => {
   }
   renderProjects();
 };
+
+// 이벤트 위임: 버튼은 렌더링마다 새로 만들어지므로,
+// 항상 그 자리에 있는 부모(filtersEl, statusEl)에 리스너를 한 번만 단다
+filtersEl.addEventListener('click', (event) => {
+  const button = event.target.closest('.filter-btn');
+  if (!button) return;
+  projectState.filter = button.dataset.lang;
+  renderProjects();
+});
+
+statusEl.addEventListener('click', (event) => {
+  if (event.target.closest('.retry')) fetchProjects();
+});
 
 // ===== 8. 폼 유효성 검사: 입력 → 상태 → 에러 표시 =====
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -202,6 +209,34 @@ fields.forEach((field) => {
   });
 });
 
+const submitBtn = form.querySelector('button[type="submit"]');
+
+// 전송 상태: 'idle' | 'sending' → 버튼과 안내 문구에 반영
+const renderSending = (isSending) => {
+  submitBtn.disabled = isSending;
+  submitBtn.textContent = isSending ? '보내는 중...' : '보내기';
+};
+
+const sendForm = async () => {
+  renderSending(true);
+  successEl.textContent = '';
+  try {
+    const response = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+      method: 'POST',
+      headers: { Accept: 'application/json' }, // JSON으로 응답받아 페이지 이동 없이 처리
+      body: new FormData(form),
+    });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    form.reset();
+    successEl.textContent = '메시지가 전송되었습니다. 감사합니다!';
+  } catch (error) {
+    console.error(error);
+    successEl.textContent = '전송에 실패했습니다. 잠시 후 다시 시도해 주세요.';
+  } finally {
+    renderSending(false);
+  }
+};
+
 form.addEventListener('submit', (event) => {
   event.preventDefault();
   const results = [...fields].map((field) => ({ field, message: validate(field) }));
@@ -213,8 +248,7 @@ form.addEventListener('submit', (event) => {
     firstInvalid.field.focus();
     return;
   }
-  form.reset();
-  successEl.textContent = '입력이 확인되었습니다. (연습용 폼이라 실제로 전송되지는 않습니다)';
+  sendForm();
 });
 
 // ===== 시작 =====
